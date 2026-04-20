@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'FodaFont'; /* الاسم الذي ستستخدمه في موقعك */
+    src: url('https://raw.githubusercontent.com/اسم_المستخدم/اسم_المستودع/رئيسي/fonts/alfont_com_Foda-Free-Font.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* لتطبيق الخط على عناصر الموقع */
+body {
+    font-family: 'FodaFont', sans-serif;
+}
